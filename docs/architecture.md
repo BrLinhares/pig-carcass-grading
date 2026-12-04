@@ -27,6 +27,8 @@ web (React)  ──HTTP/JSON──▶  api (Spring Boot)  ──JPA──▶  Po
 
 ## Database
 
+The full model (ER diagram and data dictionary) is in [database.md](database.md).
+
 The schema is versioned with Flyway (`api/src/main/resources/db/migration`) and Hibernate only
 validates it (`ddl-auto: validate`).
 
